@@ -5,7 +5,7 @@ function Contact() {
     <section
       id="contact"
       style={{
-        backgroundColor: "#f0f4f8",
+        backgroundColor: "#0c0d0fff",
         minHeight: "100vh",
         display: "flex",
         justifyContent: "center",
@@ -18,7 +18,7 @@ function Contact() {
         style={{
           maxWidth: "600px",
           width: "100%",
-          backgroundColor: "#ffffff",
+          backgroundColor: "#f4eeeeff",
           borderRadius: "12px",
           boxShadow: "0 6px 15px rgba(252, 167, 252, 0.2)",
           padding: "40px",
@@ -29,7 +29,7 @@ function Contact() {
 
         <div
           style={{
-            backgroundColor: "#fafcfeff",
+            backgroundColor: "#dfe4e9ff",
             color: "#333333",
             borderRadius: "10px",
             padding: "25px 20px",

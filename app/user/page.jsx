@@ -24,7 +24,7 @@ function User() {
         alignItems: "center",     
         padding: "20px",
         fontFamily: "Segoe UI, sans-serif",
-        backgroundColor: "#f0f4f8",
+        backgroundColor: "#0d0d0eff",
       }}
     >
       <div

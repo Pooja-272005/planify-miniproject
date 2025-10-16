@@ -20,10 +20,11 @@ export default function RootLayout({ children }) {
           <nav className="navbar-right">
             <Link href="/" className="nav-link">Home</Link>
          <Link href="/about" className="nav-link">About</Link>
-            <Link href="/user" className="nav-link">User</Link>
+           
             <Link href="/product" className="nav-link">Product</Link>
             <Link href="/todo" className="nav-link">ToDo</Link>
             <Link href="/feedback" className="nav-link">Feedback</Link>
+             <Link href="/user" className="nav-link">Users</Link>
             
             <Link href="/contact" className="nav-link">Contact</Link>
           </nav>

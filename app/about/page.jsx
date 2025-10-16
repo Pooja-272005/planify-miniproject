@@ -93,10 +93,11 @@ export default function AboutPage() {
             fontSize: '3rem',
             fontWeight: '700',
             marginBottom: '20px',
-            color: '#ec145cff',
+            color: '#e57da0ff',
             letterSpacing: '1.2px',
           }}
         >
+
           About Us
         </h1>
 
@@ -108,14 +109,14 @@ export default function AboutPage() {
             marginBottom: '20px',
           }}
         >
-         About Planify
+      
 
-Welcome to Planify, your go-to space for motivation, growth, and productivity. Our mission is simple: to inspire you to plan, act, and achieve your goals.
+Welcome to Planify,<br/> your go-to space for motivation, growth, and productivity. Our mission is simple: to inspire you to plan, act, and achieve your goals.
 
 At Planify, we believe that small, consistent steps lead to big transformations. Whether you’re a student, professional, or dreamer, we provide practical tips, daily inspiration, and actionable challenges to help you stay focused and motivated every day.
-<br/>
+<br/><br/>
 
-Why Planify?<br/>
+<b style={{color:"#e57da0ff"}}>Why Planify?</b><br/><br/>
 Because life is better when you have a plan — a roadmap to turn your dreams into reality. Our content is designed to encourage, energize, and guide you, making personal growth an achievable and exciting journey.
 
 Join our community and start planning your success today. Let’s make motivation a habit, not just a feeling! </p>

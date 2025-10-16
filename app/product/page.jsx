@@ -18,7 +18,12 @@ const products = [
   { id: 7, name: "Moby Dick", image: "/product/images7.jpeg", price: 450, rating: 4.2 },
   { id: 8, name: "The Catcher in the Rye", image: "/product/images8.jpeg", price: 360, rating: 4.3 },
   { id: 9, name: "Little Women", image: "/product/images9.jpeg", price: 340, rating: 4.6 },
-  { id: 10, name: "The Alchemist", image: "/product/images10.jpeg", price: 370, rating: 4.7 },
+  { id: 10, name: "The Alchemist", image: "/product/images10.jpeg", price: 370, rating: 4.7 },  { id: 5, name: "Pride and Prejudice", image: "/product/images5.jpeg", price: 320, rating: 4.5 },
+  { id: 11, name: "The Great Gatsby", image: "/product/images6.jpeg", price: 350, rating: 4.4 },
+  { id: 12, name: "Moby Dick", image: "/product/images7.jpeg", price: 450, rating: 4.2 },
+  { id: 13, name: "The Catcher in the Rye", image: "/product/images8.jpeg", price: 360, rating: 4.3 },
+  { id: 14, name: "Little Women", image: "/product/images9.jpeg", price: 340, rating: 4.6 },
+  { id: 15, name: "The Alchemist", image: "/product/images10.jpeg", price: 370, rating: 4.7 },
 ];
 
 export default function ProductPage() {
@@ -130,22 +135,26 @@ export default function ProductPage() {
       </h3>
       <p style={{ margin: "4px 0", fontWeight: "bold" }}>₹{product.price}</p>
       <p style={{ margin: "4px 0", color: "#ff6347" }}>⭐ {product.rating}</p>
+     
+
       <button
-        onClick={() => handleAddToCart(product)}
-        style={{
-          marginTop: "8px",
-          padding: "8px 16px",
-          backgroundColor: "green",
-          color: "white",
-          border: "none",
-          borderRadius: "6px",
-          cursor: "pointer",
-          fontSize: "1rem",
-          width: "100%", // ✅ button full width of box
-        }}
-      >
-        Add to Cart
-      </button>
+  onClick={() => handleAddToCart(product)}
+  disabled={cart.some((item) => item.id === product.id)} // ✅ disables button if already in cart
+  style={{
+    marginTop: "8px",
+    padding: "8px 16px",
+    backgroundColor: cart.some((item) => item.id === product.id) ? "gray" : "green", // ✅ change color
+    color: "white",
+    border: "none",
+    borderRadius: "6px",
+    cursor: cart.some((item) => item.id === product.id) ? "not-allowed" : "pointer",
+    fontSize: "1rem",
+    width: "100%",
+  }}
+>
+  {cart.some((item) => item.id === product.id) ? "Added ✅" : "Add to Cart"}
+</button>
+
     </div>
   ))}
 </div>
